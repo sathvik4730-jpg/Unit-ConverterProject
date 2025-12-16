@@ -1,0 +1,8 @@
+FromValue,FromUnit,ToUnit,Result,DateTime
+100.0,Celsius,Fahrenheit,0.0,2025-12-08 11:16:33
+1.0,Kilometer,Meter,1000.0,2025-12-08 12:08:14
+50.0,Meter,Kilometer,0.05,2025-12-08 12:16:30
+98.0,Celsius,Fahrenheit,0.0,2025-12-08 12:17:02
+2.0,Hour,Minute,120.0,2025-12-08 12:19:38
+60.0,Kilogram,Gram,60000.0,2025-12-08 12:20:12
+1000.0,Celsius,Fahrenheit,1800.0,2025-12-08 12:49:18

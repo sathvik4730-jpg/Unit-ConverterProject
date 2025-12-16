@@ -1,0 +1,7 @@
+Category,FromUnit,ToUnit,Factor
+length,meter,centimeter,100
+length,centimeter,meter,0.01
+length,kilometer,meter,1000
+Mass,kilogram,gram,1000
+Mass,gram,kilogram,0.001
+Mass,kilogram,pound,2.20462
